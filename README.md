@@ -1,6 +1,6 @@
 ### Dani Pratama (`Hansooyoung`)
 
-Electrical Engineering undergraduate in Indonesia building offline mobile prototypes with Flutter, small-scale image classification experiments, and web applications.
+Electrical Engineering undergraduate
 
 ---
 
